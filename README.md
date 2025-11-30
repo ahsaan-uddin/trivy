@@ -1,34 +1,32 @@
-# Trivy
-
 # 🔍 Trivy – Complete DevOps Guide
 
 ## 📌 Table of Contents
 
-1. [Introduction](https://www.notion.so/Trivy-24af1deca66580d2a424fdec55dec2be?pvs=21)
-2. [Key Features](https://www.notion.so/Trivy-24af1deca66580d2a424fdec55dec2be?pvs=21)
-3. [How Trivy Works](https://www.notion.so/Trivy-24af1deca66580d2a424fdec55dec2be?pvs=21)
-4. [System Requirements](https://www.notion.so/Trivy-24af1deca66580d2a424fdec55dec2be?pvs=21)
-5. [Installation](https://www.notion.so/Trivy-24af1deca66580d2a424fdec55dec2be?pvs=21)
-    - [Linux](https://www.notion.so/Trivy-24af1deca66580d2a424fdec55dec2be?pvs=21)
-    - [macOS](https://www.notion.so/Trivy-24af1deca66580d2a424fdec55dec2be?pvs=21)
-    - [Windows](https://www.notion.so/Trivy-24af1deca66580d2a424fdec55dec2be?pvs=21)
-    - [Docker](https://www.notion.so/Trivy-24af1deca66580d2a424fdec55dec2be?pvs=21)
-    - [Kubernetes Plugin](https://www.notion.so/Trivy-24af1deca66580d2a424fdec55dec2be?pvs=21)
-6. [Basic Usage](https://www.notion.so/Trivy-24af1deca66580d2a424fdec55dec2be?pvs=21)
-7. [Advanced Usage](https://www.notion.so/Trivy-24af1deca66580d2a424fdec55dec2be?pvs=21)
-    - [Scanning Container Images](https://www.notion.so/Trivy-24af1deca66580d2a424fdec55dec2be?pvs=21)
-    - [Scanning Filesystem](https://www.notion.so/Trivy-24af1deca66580d2a424fdec55dec2be?pvs=21)
-    - [Scanning Git Repositories](https://www.notion.so/Trivy-24af1deca66580d2a424fdec55dec2be?pvs=21)
-    - [Scanning SBOM Files](https://www.notion.so/Trivy-24af1deca66580d2a424fdec55dec2be?pvs=21)
-    - [Scanning Kubernetes Clusters](https://www.notion.so/Trivy-24af1deca66580d2a424fdec55dec2be?pvs=21)
-    - [Scanning AWS ECR](https://www.notion.so/Trivy-24af1deca66580d2a424fdec55dec2be?pvs=21)
-8. [Integration with CI/CD](https://www.notion.so/Trivy-24af1deca66580d2a424fdec55dec2be?pvs=21)
-    - [Jenkins Pipeline Example](https://www.notion.so/Trivy-24af1deca66580d2a424fdec55dec2be?pvs=21)
-    - [GitHub Actions Example](https://www.notion.so/Trivy-24af1deca66580d2a424fdec55dec2be?pvs=21)
-9. [Report Formats](https://www.notion.so/Trivy-24af1deca66580d2a424fdec55dec2be?pvs=21)
-10. [Best Practices](https://www.notion.so/Trivy-24af1deca66580d2a424fdec55dec2be?pvs=21)
-11. [Troubleshooting](https://www.notion.so/Trivy-24af1deca66580d2a424fdec55dec2be?pvs=21)
-12. [References](https://www.notion.so/Trivy-24af1deca66580d2a424fdec55dec2be?pvs=21)
+1. [Introduction](https://github.com/ahsaan-uddin/trivy#-introduction)
+2. [Key Features](https://github.com/ahsaan-uddin/trivy#-key-features)
+3. [How Trivy Works](https://github.com/ahsaan-uddin/trivy#-how-trivy-works)
+4. [System Requirements](https://github.com/ahsaan-uddin/trivy#-system-requirements)
+5. [Installation](https://github.com/ahsaan-uddin/trivy#-installation)
+    - [Linux](https://github.com/ahsaan-uddin/trivy#linux)
+    - [macOS](https://github.com/ahsaan-uddin/trivy#macos)
+    - [Windows](https://github.com/ahsaan-uddin/trivy#windows-chocolatey)
+    - [Docker](https://github.com/ahsaan-uddin/trivy#docker)
+    - [Kubernetes Plugin](https://github.com/ahsaan-uddin/trivy#kubernetes-plugin)
+6. [Basic Usage](https://github.com/ahsaan-uddin/trivy#-basic-usage)
+7. [Advanced Usage](https://github.com/ahsaan-uddin/trivy#-advanced-usage)
+    - [Scanning Container Images](https://github.com/ahsaan-uddin/trivy#scanning-container-images)
+    - [Scanning Filesystem](https://github.com/ahsaan-uddin/trivy#scanning-filesystem)
+    - [Scanning Git Repositories](https://github.com/ahsaan-uddin/trivy#scanning-git-repositories)
+    - [Scanning SBOM Files](https://github.com/ahsaan-uddin/trivy#scanning-sbom-files)
+    - [Scanning Kubernetes Clusters](https://github.com/ahsaan-uddin/trivy#scanning-kubernetes-clusters)
+    - [Scanning AWS ECR](https://github.com/ahsaan-uddin/trivy?tab=readme-ov-file#scanning-aws-ecr)
+8. [Integration with CI/CD](https://github.com/ahsaan-uddin/trivy?tab=readme-ov-file#-integration-with-cicd)
+    - [Jenkins Pipeline Example](https://github.com/ahsaan-uddin/trivy?tab=readme-ov-file#jenkins-pipeline-example)
+    - [GitHub Actions Example](https://github.com/ahsaan-uddin/trivy?tab=readme-ov-file#github-actions-example)
+9. [Report Formats](https://github.com/ahsaan-uddin/trivy?tab=readme-ov-file#-report-formats)
+10. [Best Practices](https://github.com/ahsaan-uddin/trivy?tab=readme-ov-file#-best-practices)
+11. [Troubleshooting](https://github.com/ahsaan-uddin/trivy?tab=readme-ov-file#-troubleshooting)
+12. [References](https://github.com/ahsaan-uddin/trivy?tab=readme-ov-file#-references)
 
 ---
 
@@ -254,6 +252,6 @@ trivy image --format json --output results.json myapp:latest
 
 ## 📚 References
 
-- Trivy Official Docs
+- [Trivy Official Docs](https://trivy.dev/docs/latest/guide/)
 - [Trivy GitHub Repo](https://github.com/aquasecurity/trivy)
 - CVE Details
